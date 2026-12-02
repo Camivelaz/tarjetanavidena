@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una Navidad Mágica</title>
+    <link rel="stylesheet" href="estilos.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <canvas id="nieve"></canvas>
+
+    <header class="encabezado">
+        <div class="estrella">✦</div>
+        <h1>Una Navidad Mágica</h1>
+        <p>Un pequeño regalo lleno de magia, cariño e ilusión</p>
+    </header>
+
+    <main>
+        <section class="libro-contenedor">
+
+            <div class="libro" id="libro">
+
+                <div class="lomo"></div>
+
+                <div class="pagina pagina-izquierda">
+                    <div class="decoracion-esquina">❄</div>
+                    <h2>Una noche especial</h2>
+                    <p class="subtitulo">La magia de la Navidad</p>
+
+                    <div id="escena3d">
+                        <div class="cargando">Preparando la magia navideña...</div>
+                    </div>
+
+                    <div class="frase-izquierda">
+                        <span>❄</span>
+                        Que nunca falten los sueños, la alegría y la ilusión.
+                        <span>❄</span>
+                    </div>
+                </div>
+
+                <div class="pagina pagina-derecha">
+                    <div class="decoracion-esquina derecha">✦</div>
+
+                    <div class="contenido-mensaje">
+                        <span class="etiqueta">UN REGALO PARA TI</span>
+                        <h2 id="tituloMensaje">¡Feliz Navidad!</h2>
+
+                        <div class="separador">
+                            <span>❄</span>
+                            <span>✦</span>
+                            <span>❄</span>
+                        </div>
+
+                        <p id="mensaje">
+                            Que esta Navidad esté llena de momentos bonitos,
+                            sonrisas sinceras y personas especiales.
+
+                            Que cada día traiga una nueva razón para sonreír
+                            y que nunca se apague la magia de estas fechas.
+
+                            ¡Te deseo una Navidad maravillosa!
+                        </p>
+
+                        <div class="firma">
+                            Con cariño,
+                            <strong id="firmaMensaje">Alguien especial</strong>
+                        </div>
+
+                        <div class="regalo">🎁</div>
+                    </div>
+                </div>
+
+                <div class="portada" id="portada">
+                    <div class="portada-marco">
+                        <div class="copos-portada">❄　✦　❄</div>
+                        <div class="portada-arbol">🎄</div>
+                        <h2>Navidad</h2>
+                        <p>Un cuento lleno de magia</p>
+                        <div class="portada-estrellas">✦　❄　✦</div>
+                        <button id="abrirLibro" class="boton-abrir">
+                            Abrir regalo
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="indicacion" id="indicacion">
+    ✨ Presiona «Abrir regalo» para descubrir la sorpresa ✨
+</div>
+
+<div class="acciones-libro">
+    <button id="cerrarLibro" class="boton-cerrar" hidden>
+        📕 Cerrar librito
+    </button>
+</div>
+        <section class="editor">
+            <div class="editor-titulo">
+                <span>✧</span>
+                <h2>Personaliza tu tarjeta</h2>
+                <span>✧</span>
+            </div>
+
+            <div class="editor-grid">
+                <div class="campo">
+                    <label for="nuevoTitulo">Título del mensaje</label>
+                    <input type="text" id="nuevoTitulo"
+                           value="¡Feliz Navidad!">
+                </div>
+
+                <div class="campo">
+                    <label for="nuevaFirma">Tu firma</label>
+                    <input type="text" id="nuevaFirma"
+                           value="Alguien especial">
+                </div>
+
+                <div class="campo campo-completo">
+                    <label for="nuevoMensaje">Escribe tu mensaje</label>
+                    <textarea id="nuevoMensaje" rows="5">Que esta Navidad esté llena de momentos bonitos, sonrisas sinceras y personas especiales.
+
+Que cada día traiga una nueva razón para sonreír y que nunca se apague la magia de estas fechas.
+
+¡Te deseo una Navidad maravillosa!</textarea>
+                </div>
+            </div>
+
+            <div class="botones-editor">
+                <button id="actualizar" class="boton-principal">
+                    ✨ Actualizar tarjeta
+                </button>
+                <button id="animar" class="boton-secundario">
+                    ❄ Activar magia
+                </button>
+                <button id="reiniciar" class="boton-secundario">
+                    ↻ Reiniciar libro
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Hecho con magia navideña ❄️</p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
